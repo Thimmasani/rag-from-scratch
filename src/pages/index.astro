@@ -94,14 +94,17 @@ import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 				</p>
 			</section>
 
-			<section class="series-card placeholder">
+			<section class="series-card">
 				<div class="series-top">
-					<h2 class="series-title">Recommendations &amp; Search</h2>
-					<span class="coming-soon-tag">planned</span>
+					<h2 class="series-title">E-commerce Search &amp; Ranking</h2>
+					<span class="series-meta">in progress &middot; theory + Colab notebooks, measured on Amazon ESCI</span>
 				</div>
-				<p class="series-desc">
-					Learning-to-rank, CTR calibration, cold start, the retrieval&rarr;ranking&rarr;rerank funnel
-					outside of RAG.
+				<ul class="part-list">
+					<li><a href="/blog/search-from-scratch-00-foundation/">0. Data, metrics, and what a baseline means</a></li>
+				</ul>
+				<p class="series-desc next-up">
+					Next: inverted index and BM25, pretrained embeddings and ANN, two-tower models,
+					cross-encoders, learning-to-rank, LLM reranking. Each part ships with a Colab notebook.
 				</p>
 			</section>
 
@@ -212,6 +215,11 @@ import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 		color: rgb(var(--gray-dark));
 		margin: 0.5em 0 1em 0;
 		max-width: 620px;
+	}
+	.series-desc.next-up {
+		margin: 1em 0 0 0;
+		font-size: 0.85em;
+		font-style: italic;
 	}
 	.placeholder .series-title {
 		color: rgb(var(--gray-dark));
